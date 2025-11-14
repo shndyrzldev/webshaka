@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shaka Teknoindo Semesta</title>
+  <meta name="description" content="STS is a technology and digital innovation company empowering businesses with scalable digital solutions." />
+  <link rel="icon" type="image/svg+xml" href="assets/logosts.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css" />
+</head>
+
+<body id="top">
+  <header id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/logosts.png" alt="STS Logo" width="57" height="50" />
+      </a>
+     <nav class="desktop">
+        <a href="#products">Product</a>
+        <a href="#training">Training</a>
+        <a href="#about">About</a>
+
+        <!-- PREMIUM DROPDOWN -->
+        <div class="dropdown-premium">
+          <button class="dropdown-trigger">
+            Library <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <div class="dropdown-premium-menu">
+            <a href="#sales-tools">Sales Tools</a>
+          </div>
+        </div>
+
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+
+
+      <button class="hamburger" aria-label="menu" id="hamburger" aria-expanded="false">☰</button>
+    </div>
+   <nav id="mobileMenu">
+      <div class="container">
+        <a href="#products">Product</a>
+        <a href="#training">Training</a>
+        <a href="#about">About</a>
+
+        <!-- PREMIUM ACCORDION -->
+        <button class="mobile-accordion-btn">
+          Library <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <div class="mobile-accordion-panel">
+          <a href="#sales-tools">Sales Tools</a>
+        </div>
+
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <canvas id="particleCanvas"></canvas>
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>Empowering Business Through <span class="accent">Digital Innovation</span></h1>
+        <p><b>ShakaTekno</b> helps organizations accelerate growth with smart, scalable, and future-ready technology solutions.</p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+          <!-- <button class="btn btn-ghost" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">See Our Work</button> -->
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section fade-in">
+      <div class="container">
+        <h2>Our <span class="accent">Products</span></h2>
+        <div class="grid products-grid">
+          <!-- PandoraFMS -->
+          <div class="product-card">
+            <div class="image-frame">
+              <img src="assets/pandorafms.png" alt="Pandora FMS" />
+            </div>
+            <h3>Pandora FMS</h3>
+            <p>Pandora FMS (Flexible Monitoring System) is an all-in-one monitoring solution for servers, networks, applications, and business processes. It helps enterprises gain full visibility and control over their IT infrastructure in real time.</p>
+            <a href="https://pandorafms.com" target="_blank" class="btn btn-primary">Learn More</a>
+          </div>
+          <!-- Soca AI -->
+          <div class="product-card">
+            <div class="image-frame">
+              <img src="assets/soca-ai.svg" alt="Soca AI" />
+            </div>
+            <h3>Soca AI</h3>
+            <p>Soca AI is a Big Data Enhancement with Chat & Voice Agent platform designed to help businesses transform data into decisions. With advanced AI-powered automation and natural interaction, Soca enhances efficiency and collaboration.</p>
+            <a href="https://soca.ai" target="_blank" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="training" class="training-section fade-in-section">
+      <div class="container">
+        <h2>Our <span class="accent">Training</span></h2>
+        <div class="container training-wrapper">
+          <!-- LEFT SIDE: Accordion -->
+          <div class="training-text fade-in">
+            <div class="accordion">
+              <div class="accordion-item active" data-image="assets/vsim2.png">
+                <button class="accordion-header">
+                  <h3>1. Build Quickly</h3>
+                  <span class="icon">+</span>
+                </button>
+                <div class="accordion-content" style="max-height: 200px;">
+                  <p>Empower your team with rapid prototyping and hands-on workshops that accelerate digital transformation.</p>
+                </div>
+              </div>
+              <div class="accordion-item" data-image="assets/soca-ai.svg">
+                <button class="accordion-header">
+                  <h3>2. Run Easily</h3>
+                  <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <p>Streamlined implementation support ensures your systems and workflows operate seamlessly.</p>
+                </div>
+              </div>
+              <div class="accordion-item" data-image="assets/pandorafms.png">
+                <button class="accordion-header">
+                  <h3>3. Control Securely</h3>
+                  <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <p>Maintain governance and data privacy with secure, customized enterprise solutions.</p>
+                </div>
+              </div>
+            </div>
+            <a href="https://shakateknoindo.com/contact" target="_blank" class="btn-consult fade-in">Consult With Us</a>
+          </div>
+          <!-- RIGHT SIDE: Dynamic Image -->
+          <div class="training-image fade-in">
+            <div class="mockup-frame">
+              <img id="trainingImage" src="assets/pandorafms.png" alt="Training Preview" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="about" class="about-section">
+      <div class="container fade-in">
+        <h2>About ShakaTekno</h2>
+        <p>ShakaTekno is a technology and digital innovation company specializing in software development, IT consulting, and transformation strategy for global enterprises. We aim to empower businesses through future-ready, scalable digital solutions.</p>
+      </div>
+    </section>    
+
+    <section id="contact" class="contact-section fade-in">
+      <div class="container">
+        <h2>Contact <span class="accent">Us</span></h2>
+        <div class="contact-grid">
+          <!-- Left Info Section -->
+          <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p>Have a question, partnership idea, or need a demo?<br />We’d love to hear from you — let’s build something great together.</p>
+            <div class="contact-details">
+              <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <p>Menara Pondok Indah Lt.2</p>
+                  <p>Kebayoran Lama, Jakarta Selatan - Indonesia</p>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i class="fa-solid fa-phone"></i>
+                <p>+62 816-1427-651</p>
+              </div>
+              <div class="detail-item">
+                <i class="fa-solid fa-envelope"></i>
+                <p>info@shakateknoindo.com</p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/company/shaka-teknoindo-semesta/" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/shakatekno.id/" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@shakatekno" aria-label="Youtube" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <!-- Right Contact Form -->
+          <div class="contact-form">
+            <form id="contactForm" action="sendmail.php" method="POST">
+              <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required />
+              </div>
+              <div class="form-group">
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <p id="formStatus" class="form-status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer>
+  <div class="container">
+    <!-- Footer 3 Kolom -->
+    <div class="footer-content-grid">
+      
+      <!-- Kolom 1: Brand & Social -->
+      <div class="footer-column footer-brand-info">
+        <img src="assets/logosts.png" alt="STS Logo" class="footer-logo" />
+        <p class="footer-tagline"><b>ShakaTekno</b> subsidiary of <b><a href="https://k-egp.com" target="_blank" class="link-orange">EGP</a></b></p>
+        <div class="footer-social-icons">
+          <a href="https://www.linkedin.com/company/shaka-teknoindo-semesta/" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/shakatekno.id/" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@shakatekno" aria-label="YouTube" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Kolom 2: Explore Links -->
+      <div class="footer-column footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#training">Our Training</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Contact Info -->
+      <div class="footer-column footer-contact">
+        <h4>Contact</h4>
+        <div class="contact-group">
+          <strong>Head Office</strong>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Menara Pondok Indah Lt.2, Kebayoran Lama, Jakarta Selatan - Indonesia</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@shakateknoindo.com">info@shakateknoindo.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+628161427651">+62 816-1427-651</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bagian Bawah Footer untuk Copyright -->
+    <div class="footer-bottom">
+      <p>
+        © 2024 - <span id="year"></span> <b>ShakaTekno</b> | All rights reserved.
+      </p>
+    </div>
+  </div>
+  <a href="#top" id="backToTopBtn" class="back-to-top" title="Go to top"></a>
+</footer>
+
+  <script src="scripts.js"></script>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const form = e.target;
+      const formData = new FormData(form);
+      const status = document.getElementById("formStatus");
+      status.textContent = "Sending message...";
+      status.style.color = "#333";
+      try {
+        const response = await fetch("sendmail.php", {
+          method: "POST",
+          body: formData,
+        });
+        const result = await response.text();
+        if (result.trim() === "success") {
+          status.textContent = "✅ Your message has been sent successfully!";
+          status.style.color = "#00c48c";
+          form.reset();
+        } else {
+          status.textContent = "❌ Failed to send message. Please try again.";
+          status.style.color = "#ff4d4f";
+        }
+      } catch (error) {
+        status.textContent = "⚠️ An error occurred. Please check your connection.";
+        status.style.color = "#ff4d4f";
+      }
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+===== SERVER REPORT (2025-11-03 02:00:04 WIB) =====
+
+OS & Kernel
+NAME="Rocky Linux"
+VERSION="10.0 (Red Quartz)"
+ID="rocky"
+VERSION_ID="10.0"
+Linux 6.12.0-55.40.1.el10_0.x86_64 #1 SMP PREEMPT_DYNAMIC Fri Oct 24 11:07:54 UTC 2025 GNU/Linux
+egrep: warning: egrep is obsolescent; using grep -E
+      Virtualization: kvm
+    Operating System: Rocky Linux 10.0 (Red Quartz)
+              Kernel: Linux 6.12.0-55.40.1.el10_0.x86_64
+        Architecture: x86-64
+
+CPU & Memory
+vCPU: 2
+egrep: warning: egrep is obsolescent; using grep -E
+CPU(s):                               2
+On-line CPU(s) list:                  0,1
+Model name:                           AMD EPYC 9354P 32-Core Processor
+BIOS Model name:                      pc-i440fx-9.2  CPU @ 2.0GHz
+Thread(s) per core:                   1
+L3 cache:                             32 MiB (2 instances)
+NUMA node0 CPU(s):                    0,1
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       1.2Gi       5.3Gi        27Mi       1.3Gi       6.3Gi
+Swap:             0B          0B          0B
+MemTotal:        7861736 kB
+
+Disk & FS
+NAME    SIZE TYPE FSTYPE  MOUNTPOINT
+sda     100G disk         
+├─sda1    2M part         
+├─sda2  200M part vfat    /boot/efi
+├─sda3 1000M part xfs     /boot
+└─sda4 98.8G part xfs     /
+sr0       4M rom  iso9660 
+Filesystem     Type      Size  Used Avail Use% Mounted on
+/dev/sda4      xfs        99G  3.9G   95G   4% /
+devtmpfs       devtmpfs  4.0M     0  4.0M   0% /dev
+tmpfs          tmpfs     3.8G     0  3.8G   0% /dev/shm
+tmpfs          tmpfs     1.5G  980K  1.5G   1% /run
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda3      xfs       936M  671M  266M  72% /boot
+/dev/sda2      vfat      200M   13M  187M   7% /boot/efi
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs          tmpfs     768M  4.0K  768M   1% /run/user/0
+
+Network
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             72.61.140.162/24 2a02:4780:59:4c4b::1/48 fe80::66e8:d4ff:feb5:c5b1/64 
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                              
+LISTEN 0      128          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=1011,fd=7))                                                                                                      
+LISTEN 0      4096         0.0.0.0:111        0.0.0.0:*    users:(("rpcbind",pid=829,fd=5),("systemd",pid=1,fd=229))                                                                           
+LISTEN 0      151                *:3306             *:*    users:(("mysqld",pid=25749,fd=22))                                                                                                  
+LISTEN 0      4096               *:9090             *:*    users:(("systemd",pid=1,fd=260))                                                                                                    
+LISTEN 0      128             [::]:22            [::]:*    users:(("sshd",pid=1011,fd=8))                                                                                                      
+LISTEN 0      511                *:80               *:*    users:(("httpd",pid=44957,fd=4),("httpd",pid=44710,fd=4),("httpd",pid=44706,fd=4),("httpd",pid=44705,fd=4),("httpd",pid=20996,fd=4))
+LISTEN 0      4096            [::]:111           [::]:*    users:(("rpcbind",pid=829,fd=7),("systemd",pid=1,fd=232))                                                                           
+LISTEN 0      511                *:443              *:*    users:(("httpd",pid=44957,fd=6),("httpd",pid=44710,fd=6),("httpd",pid=44706,fd=6),("httpd",pid=44705,fd=6),("httpd",pid=20996,fd=6))
+LISTEN 0      70                 *:33060            *:*    users:(("mysqld",pid=25749,fd=19))                                                                                                  
+
+Firewall & SELinux
+firewalld not active
+SELinux status:                 disabled
+
+Tuned profile & limits
+Current active profile: throughput-performance
+ulimit -n: 1024
+LimitNOFILE=524288
+
+Apache (httpd)
+Server version: Apache/2.4.63 (Rocky Linux)
+Server built:   Jul 15 2025 00:00:00
+egrep: warning: egrep is obsolescent; using grep -E
+Server MPM:     event
+egrep: warning: egrep is obsolescent; using grep -E
+Passing arguments to httpd using apachectl is no longer supported.
+You can only start/stop/restart httpd using this script.
+To pass extra arguments to httpd, see the httpd.service(8)
+man page.
+
+PHP
+PHP 8.3.27 (cli) (built: Oct 21 2025 14:53:41) (NTS gcc x86_64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.27, Copyright (c) Zend Technologies
+    with Zend OPcache v8.3.27, Copyright (c), by Zend Technologies
+egrep: warning: egrep is obsolescent; using grep -E
+gd
+libxml
+mbstring
+mysqli
+pdo_mysql
+xml
+xmlreader
+xmlwriter
+zip
+max_execution_time => 0 => 0
+memory_limit => 512M => 512M
+post_max_size => 32M => 32M
+upload_max_filesize => 32M => 32M
+opcache.memory_consumption => 128 => 128
+● php-fpm.service - The PHP FastCGI Process Manager
+     Loaded: loaded (/usr/lib/systemd/system/php-fpm.service; enabled; preset: disabled)
+     Active: active (running) since Sat 2025-11-01 02:36:59 WIB; 1 day 23h ago
+ Invocation: 306e5f072b624aeeb8d0b42c99bbfb8e
+   Main PID: 41151 (php-fpm)
+     Status: "Processes active: 0, idle: 6, Requests: 611, slow: 0, Traffic: 0.00req/sec"
+      Tasks: 7 (limit: 48696)
+     Memory: 61.5M (peak: 165.6M)
+        CPU: 16.260s
+     CGroup: /system.slice/php-fpm.service
+user = apache
+group = apache
+listen = /run/php-fpm/www.sock
+listen.acl_users = apache,nginx
+listen.allowed_clients = 127.0.0.1
+pm.max_children = 50
+pm.start_servers = 5
+pm.min_spare_servers = 5
+pm.max_spare_servers = 35
+
+MySQL
+mysql  Ver 8.4.6 for Linux on x86_64 (Source distribution)
+● mysqld.service - MySQL 8.4 database server
+     Loaded: loaded (/usr/lib/systemd/system/mysqld.service; enabled; preset: disabled)
+     Active: active (running) since Sat 2025-11-01 02:07:43 WIB; 1 day 23h ago
+ Invocation: 106b759a3ff2481988f79dc6685a9320
+   Main PID: 25749 (mysqld)
+     Status: "Server is operational"
+      Tasks: 43 (limit: 48696)
+     Memory: 575.8M (peak: 576.3M)
+        CPU: 8min 29.962s
+     CGroup: /system.slice/mysqld.service
+MySQL: cannot query (no auth).
+
+Node.js
+node not found
+
+PerfexCRM
+Perfex path not found (/var/www/perfex)
